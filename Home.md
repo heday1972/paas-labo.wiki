@@ -37,6 +37,12 @@ azure-storage-common==0.37.1
 azure-storage-nspkg==3.1.0
 oauthlib==3.1.1
 
+
+
+https://docs.microsoft.com/ja-jp/rest/api/datalakeanalytics/storage-accounts/list-sas-tokens
+
+
+
 https://github.com/Azure/azure-storage-python/issues/609
 
 https://github.com/Azure/azure-storage-python/blob/b8c5c9a1bc73065fd015c0fec75617cef263c6ee/azure-storage-file/azure/storage/file/fileservice.py#L233
