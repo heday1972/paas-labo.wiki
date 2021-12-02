@@ -1,5 +1,15 @@
 problem regarding SAS token query string
 
+https://stackoverflow.com/questions/59203658/sas-to-access-blob-container-azure-python
+pip uninstall azure-storage
+pip install azure-storage-blob==2.1.0
+
+which is different from the v2.1 version.
+
+v12 - https://docs.microsoft.com/en-us/azure/storage/blobs/storage-quickstart-blobs-python
+
+v2.1 - https://docs.microsoft.com/en-us/azure/storage/blobs/storage-quickstart-blobs-python-legacy
+
 https://www.titanwolf.org/Network/q/81b266a2-b6b1-448b-bf0d-cd5431282e88/y
 https://github.com/Azure/azure-storage-python/issues/462
 https://github.com/Azure/azure-storage-python/issues/543
