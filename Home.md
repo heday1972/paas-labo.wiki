@@ -1,5 +1,6 @@
 problem regarding SAS token query string
 
+https://www.titanwolf.org/Network/q/81b266a2-b6b1-448b-bf0d-cd5431282e88/y
 https://github.com/Azure/azure-storage-python/issues/462
 https://github.com/Azure/azure-storage-python/issues/543
 
