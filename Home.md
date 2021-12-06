@@ -57,12 +57,9 @@ Error while Creating blob
 =========
 
 (base) HedayMac:block_blob_services heday1972$ python test_sas.py 
-sample_blob1
-(base) HedayMac:block_blob_services heday1972$ python test_sas.py 
-Client-Request-ID=66a4e576-53bb-11ec-b665-5cf9388a50f8 Retry policy did not allow for a retry: Server-Timestamp=Thu, 02 Dec 2021 22:01:28 GMT, Server-Request-ID=c369addb-a01e-009d-1ac8-e7ac80000000, HTTP status code=409, Exception=The specified container is being deleted. Try operation later.<?xml version="1.0" encoding="utf-8"?><Error><Code>ContainerBeingDeleted</Code><Message>The specified container is being deleted. Try operation later.RequestId:c369addb-a01e-009d-1ac8-e7ac80000000Time:2021-12-02T22:01:29.4350749Z</Message></Error>.
-Client-Request-ID=66fce8ca-53bb-11ec-b665-5cf9388a50f8 Retry policy did not allow for a retry: Server-Timestamp=Thu, 02 Dec 2021 22:01:28 GMT, Server-Request-ID=c369ade8-a01e-009d-24c8-e7ac80000000, HTTP status code=404, Exception=The specified container does not exist.<?xml version="1.0" encoding="utf-8"?><Error><Code>ContainerNotFound</Code><Message>The specified container does not exist.RequestId:c369ade8-a01e-009d-24c8-e7ac80000000Time:2021-12-02T22:01:29.4570626Z</Message></Error>.
+Client-Request-ID=1c168480-56cf-11ec-9800-5cf9388a50f8 Retry policy did not allow for a retry: Server-Timestamp=Mon, 06 Dec 2021 20:00:07 GMT, Server-Request-ID=b05b545d-401e-0072-09db-eaa7fe000000, HTTP status code=403, Exception=Server failed to authenticate the request. Make sure the value of Authorization header is formed correctly including the signature.<?xml version="1.0" encoding="utf-8"?><Error><Code>AuthenticationFailed</Code><Message>Server failed to authenticate the request. Make sure the value of Authorization header is formed correctly including the signature.RequestId:b05b545d-401e-0072-09db-eaa7fe000000Time:2021-12-06T20:00:07.4262353Z</Message><AuthenticationErrorDetail>sr is mandatory. Cannot be empty</AuthenticationErrorDetail></Error>.
 Traceback (most recent call last):
-  File "test_sas.py", line 19, in <module>
+  File "test_sas.py", line 20, in <module>
     service.create_blob_from_path(container_name,'sample_blob1',file_path)
   File "/Users/heday1972/opt/anaconda3/lib/python3.8/site-packages/azure/storage/blob/blockblobservice.py", line 398, in create_blob_from_path
     return self.create_blob_from_stream(
@@ -78,7 +75,11 @@ Traceback (most recent call last):
     _http_error_handler(
   File "/Users/heday1972/opt/anaconda3/lib/python3.8/site-packages/azure/storage/common/_error.py", line 118, in _http_error_handler
     raise AzureHttpError(message, http_error.status)
-
+azure.common.AzureHttpError: Server failed to authenticate the request. Make sure the value of Authorization header is formed correctly including the signature.
+<?xml version="1.0" encoding="utf-8"?><Error><Code>AuthenticationFailed</Code><Message>Server failed to authenticate the request. Make sure the value of Authorization header is formed correctly including the signature.
+RequestId:b05b545d-401e-0072-09db-eaa7fe000000
+Time:2021-12-06T20:00:07.4262353Z</Message><AuthenticationErrorDetail>sr is mandatory. Cannot be empty</AuthenticationErrorDetail></Error>
+(base) HedayMac:block_blob_services heday1972$ 
 
 
 
