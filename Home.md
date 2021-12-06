@@ -147,8 +147,38 @@ Time:2021-12-06T18:50:47.3437595Z</Message><AuthenticationErrorDetail>sr is mand
 (base) HedayMac:block_blob_services heday1972$ 
 
 
+=====================================
+test_sas.py
+=====================================
+from azure.storage.blob import BlockBlobService
+from azure.storage.blob import PublicAccess
 
+account_name='htkh20211101'
+container_name='testcontainer'
+file_path='sample.png'
+blob_name='sample_blob1'
 
+# アカウントキーによる認証
+account_key='SKF9mklViwQAQmrkbH4FjXWcJYBYcphw66kWlUXNVmLWRQEnZEtRsk1fPsomQtNwbZgZFsRO4TkMKciYy/yKnew=='
+#service = BlockBlobService(account_name=account_name,account_key=account_key)
+
+# SASによる認証
+sas='sv=2020-08-04&ss=bfqt&srt=sco&sp=rwdlacupitfx&se=2021-12-09T18:48:12Z&st=2021-12-06T10:48:12Z&spr=https&sig=SND6ZPrJyKrMY7mUJldeByyLlsaqgnnoYviceY6Ze14%3D'
+#sas='sp=r&st=2021-12-02T21:29:22Z&se=2021-12-03T05:29:22Z&spr=https&sv=2020-08-04&sr=b&sig=w4Feryhc7htcvH1tnQjyH%2BfXUZT%2BSXPalXXoZOUbfDY%3D'
+service = BlockBlobService(account_name=account_name,sas_token=sas)
+
+#service.create_container(container_name)
+
+#service.create_blob_from_path(container_name,'sample_blob1',file_path)
+#service.get_blob_to_path(container_name,blob_name,'download.png')
+
+#blobs = service.list_blobs(container_name)
+#for blob in blobs:
+#    print(blob.name)
+
+#service.delete_blob(container_name, blob_name)
+
+=====================================
 
 problem regarding SAS token query string
 
