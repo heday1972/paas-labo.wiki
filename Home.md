@@ -1,3 +1,5 @@
+https://github.com/Azure/azure-storage-python/search?p=1&q=sas_token
+
 # SASによる認証
 sas='??sv=2020-08-04&ss=bfqt&srt=sco&sp=rwdlacupitfx&se=2021-12-09T18:48:12Z&st=2021-12-06T10:48:12Z&spr=https&sig=SND6ZPrJyKrMY7mUJldeByyLlsaqgnnoYviceY6Ze14%3D'
 sas='???sv=2020-08-04&ss=bfqt&srt=sco&sp=rwdlacupitfx&se=2021-12-09T18:48:12Z&st=2021-12-06T10:48:12Z&spr=https&sig=SND6ZPrJyKrMY7mUJldeByyLlsaqgnnoYviceY6Ze14%3D'
