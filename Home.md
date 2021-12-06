@@ -3,18 +3,16 @@ Error while Creating container
 =========
 
 (base) HedayMac:block_blob_services heday1972$ python test_sas.py 
-sample_blob1
-(base) HedayMac:block_blob_services heday1972$ python test_sas.py 
-Client-Request-ID=6abe48f4-5682-11ec-8fe1-5cf9388a50f8 Retry policy did not allow for a retry: Server-Timestamp=Mon, 06 Dec 2021 10:51:07 GMT, Server-Request-ID=3b13b781-b01e-000a-048f-eacf49000000, HTTP status code=403, Exception=Server failed to authenticate the request. Make sure the value of Authorization header is formed correctly including the signature.<?xml version="1.0" encoding="utf-8"?><Error><Code>AuthenticationFailed</Code><Message>Server failed to authenticate the request. Make sure the value of Authorization header is formed correctly including the signature.RequestId:3b13b781-b01e-000a-048f-eacf49000000Time:2021-12-06T10:51:07.9430078Z</Message><AuthenticationErrorDetail>sr is mandatory. Cannot be empty</AuthenticationErrorDetail></Error>.
+Client-Request-ID=9af20136-56ce-11ec-81de-5cf9388a50f8 Retry policy did not allow for a retry: Server-Timestamp=Mon, 06 Dec 2021 19:56:30 GMT, Server-Request-ID=82302c98-d01e-0011-61db-eae1db000000, HTTP status code=403, Exception=Server failed to authenticate the request. Make sure the value of Authorization header is formed correctly including the signature.<?xml version="1.0" encoding="utf-8"?><Error><Code>AuthenticationFailed</Code><Message>Server failed to authenticate the request. Make sure the value of Authorization header is formed correctly including the signature.RequestId:82302c98-d01e-0011-61db-eae1db000000Time:2021-12-06T19:56:30.8885285Z</Message><AuthenticationErrorDetail>sr is mandatory. Cannot be empty</AuthenticationErrorDetail></Error>.
 Traceback (most recent call last):
-  File "test_sas.py", line 19, in <module>
-    service.create_blob_from_path(container_name,'sample_blob1',file_path)
-  File "/Users/heday1972/opt/anaconda3/lib/python3.8/site-packages/azure/storage/blob/blockblobservice.py", line 398, in create_blob_from_path
-    return self.create_blob_from_stream(
-  File "/Users/heday1972/opt/anaconda3/lib/python3.8/site-packages/azure/storage/blob/blockblobservice.py", line 520, in create_blob_from_stream
-    resp = self._put_blob(
-  File "/Users/heday1972/opt/anaconda3/lib/python3.8/site-packages/azure/storage/blob/blockblobservice.py", line 921, in _put_blob
-    return self._perform_request(request, _parse_base_properties)
+  File "test_sas.py", line 18, in <module>
+    service.create_container(container_name)
+  File "/Users/heday1972/opt/anaconda3/lib/python3.8/site-packages/azure/storage/blob/baseblobservice.py", line 602, in create_container
+    _dont_fail_on_exist(ex)
+  File "/Users/heday1972/opt/anaconda3/lib/python3.8/site-packages/azure/storage/common/_error.py", line 101, in _dont_fail_on_exist
+    raise error
+  File "/Users/heday1972/opt/anaconda3/lib/python3.8/site-packages/azure/storage/blob/baseblobservice.py", line 599, in create_container
+    self._perform_request(request)
   File "/Users/heday1972/opt/anaconda3/lib/python3.8/site-packages/azure/storage/common/storageclient.py", line 362, in _perform_request
     raise ex
   File "/Users/heday1972/opt/anaconda3/lib/python3.8/site-packages/azure/storage/common/storageclient.py", line 297, in _perform_request
@@ -25,9 +23,8 @@ Traceback (most recent call last):
     raise AzureHttpError(message, http_error.status)
 azure.common.AzureHttpError: Server failed to authenticate the request. Make sure the value of Authorization header is formed correctly including the signature.
 <?xml version="1.0" encoding="utf-8"?><Error><Code>AuthenticationFailed</Code><Message>Server failed to authenticate the request. Make sure the value of Authorization header is formed correctly including the signature.
-RequestId:3b13b781-b01e-000a-048f-eacf49000000
-Time:2021-12-06T10:51:07.9430078Z</Message><AuthenticationErrorDetail>sr is mandatory. Cannot be empty</AuthenticationErrorDetail></Error>
-
+RequestId:82302c98-d01e-0011-61db-eae1db000000
+Time:2021-12-06T19:56:30.8885285Z</Message><AuthenticationErrorDetail>sr is mandatory. Cannot be empty</AuthenticationErrorDetail></Error>
 
 
 =========
@@ -163,11 +160,11 @@ account_key='SKF9mklViwQAQmrkbH4FjXWcJYBYcphw66kWlUXNVmLWRQEnZEtRsk1fPsomQtNwbZg
 #service = BlockBlobService(account_name=account_name,account_key=account_key)
 
 # SASによる認証
-sas='sv=2020-08-04&ss=bfqt&srt=sco&sp=rwdlacupitfx&se=2021-12-09T18:48:12Z&st=2021-12-06T10:48:12Z&spr=https&sig=SND6ZPrJyKrMY7mUJldeByyLlsaqgnnoYviceY6Ze14%3D'
+sas='?sv=2020-08-04&ss=bfqt&srt=sco&sp=rwdlacupitfx&se=2021-12-09T18:48:12Z&st=2021-12-06T10:48:12Z&spr=https&sig=SND6ZPrJyKrMY7mUJldeByyLlsaqgnnoYviceY6Ze14%3D'
 #sas='sp=r&st=2021-12-02T21:29:22Z&se=2021-12-03T05:29:22Z&spr=https&sv=2020-08-04&sr=b&sig=w4Feryhc7htcvH1tnQjyH%2BfXUZT%2BSXPalXXoZOUbfDY%3D'
 service = BlockBlobService(account_name=account_name,sas_token=sas)
 
-#service.create_container(container_name)
+service.create_container(container_name)
 
 #service.create_blob_from_path(container_name,'sample_blob1',file_path)
 #service.get_blob_to_path(container_name,blob_name,'download.png')
