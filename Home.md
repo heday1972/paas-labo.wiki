@@ -1,3 +1,30 @@
+# SASによる認証
+sas='??sv=2020-08-04&ss=bfqt&srt=sco&sp=rwdlacupitfx&se=2021-12-09T18:48:12Z&st=2021-12-06T10:48:12Z&spr=https&sig=SND6ZPrJyKrMY7mUJldeByyLlsaqgnnoYviceY6Ze14%3D'
+sas='???sv=2020-08-04&ss=bfqt&srt=sco&sp=rwdlacupitfx&se=2021-12-09T18:48:12Z&st=2021-12-06T10:48:12Z&spr=https&sig=SND6ZPrJyKrMY7mUJldeByyLlsaqgnnoYviceY6Ze14%3D'
+
+
+(base) HedayMac:block_blob_services heday1972$ python test_sas.py 
+Client-Request-ID=096bff1c-56df-11ec-959b-5cf9388a50f8 Retry policy did not allow for a retry: Server-Timestamp=Mon, 06 Dec 2021 21:54:08 GMT, Server-Request-ID=69524af6-601e-008b-2aeb-ea6d1e000000, HTTP status code=403, Exception=Server failed to authenticate the request. Make sure the value of Authorization header is formed correctly including the signature.<?xml version="1.0" encoding="utf-8"?><Error><Code>AuthenticationFailed</Code><Message>Server failed to authenticate the request. Make sure the value of Authorization header is formed correctly including the signature.RequestId:69524af6-601e-008b-2aeb-ea6d1e000000Time:2021-12-06T21:54:08.0528917Z</Message><AuthenticationErrorDetail>sr is mandatory. Cannot be empty</AuthenticationErrorDetail></Error>.
+Traceback (most recent call last):
+  File "test_sas.py", line 24, in <module>
+    blobs = service.list_blobs(container_name)
+  File "/Users/heday1972/opt/anaconda3/lib/python3.8/site-packages/azure/storage/blob/baseblobservice.py", line 1216, in list_blobs
+    resp = self._list_blobs(*args, **kwargs)
+  File "/Users/heday1972/opt/anaconda3/lib/python3.8/site-packages/azure/storage/blob/baseblobservice.py", line 1287, in _list_blobs
+    return self._perform_request(request, _convert_xml_to_blob_list, operation_context=_context)
+  File "/Users/heday1972/opt/anaconda3/lib/python3.8/site-packages/azure/storage/common/storageclient.py", line 362, in _perform_request
+    raise ex
+  File "/Users/heday1972/opt/anaconda3/lib/python3.8/site-packages/azure/storage/common/storageclient.py", line 297, in _perform_request
+    raise ex
+  File "/Users/heday1972/opt/anaconda3/lib/python3.8/site-packages/azure/storage/common/storageclient.py", line 282, in _perform_request
+    _http_error_handler(
+  File "/Users/heday1972/opt/anaconda3/lib/python3.8/site-packages/azure/storage/common/_error.py", line 118, in _http_error_handler
+    raise AzureHttpError(message, http_error.status)
+azure.common.AzureHttpError: Server failed to authenticate the request. Make sure the value of Authorization header is formed correctly including the signature.
+<?xml version="1.0" encoding="utf-8"?><Error><Code>AuthenticationFailed</Code><Message>Server failed to authenticate the request. Make sure the value of Authorization header is formed correctly including the signature.
+RequestId:69524af6-601e-008b-2aeb-ea6d1e000000
+Time:2021-12-06T21:54:08.0528917Z</Message><AuthenticationErrorDetail>sr is mandatory. Cannot be empty</AuthenticationErrorDetail></Error>
+
 =========
 Error while Creating container 
 =========
