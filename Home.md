@@ -1,5 +1,5 @@
 https://docs.microsoft.com/ja-jp/learn/modules/store-access-data-cosmos-table-api/
-
+git clone https://github.com/MicrosoftDocs/mslearn-store-access-data-cosmos-table-api lensesapp
 
 https://github.com/Azure/azure-storage-python/search?p=1&q=sas_token
 
