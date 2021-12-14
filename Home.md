@@ -1,3 +1,6 @@
+https://docs.microsoft.com/ja-jp/learn/modules/store-access-data-cosmos-table-api/
+
+
 https://github.com/Azure/azure-storage-python/search?p=1&q=sas_token
 
 # SASによる認証
