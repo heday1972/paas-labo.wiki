@@ -1,4 +1,6 @@
 
+https://stackoverflow.com/questions/68772240/how-to-filter-the-query-result-for-pagination-in-tableclient-queryasync-azure
+
 https://github.com/Azure-Samples/storage-table-dotnet-getting-started/blob/master/TableStorage/AdvancedSamples.cs
 https://maku.blog/p/xyzwod2/
 
