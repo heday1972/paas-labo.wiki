@@ -1,3 +1,5 @@
+
+https://github.com/Azure-Samples/storage-table-dotnet-getting-started/blob/master/TableStorage/AdvancedSamples.cs
 https://maku.blog/p/xyzwod2/
 
 https://docs.microsoft.com/ja-jp/learn/modules/store-access-data-cosmos-table-api/
