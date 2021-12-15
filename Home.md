@@ -1,3 +1,5 @@
+https://maku.blog/p/xyzwod2/
+
 https://docs.microsoft.com/ja-jp/learn/modules/store-access-data-cosmos-table-api/
 git clone https://github.com/MicrosoftDocs/mslearn-store-access-data-cosmos-table-api lensesapp
 
