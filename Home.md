@@ -2,6 +2,10 @@ Package: Microsoft.Azure.Cosmos.Table v1.0.8
 
 Package: Azure.Data.Tables v12.3.0
 
+Query, QueryAsyncなど
+＄topを含め、$filter以外のクエリオプションを引数に受け取らないため、Takeに代わる方法はない。
+
+
 ASP.NET Web API 2 (C#) 　ODataクエリオプションサポート
 
 $top
