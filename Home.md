@@ -1,13 +1,15 @@
-Package: Microsoft.Azure.Cosmos.Table v1.0.8
+1. Package: Microsoft.Azure.Cosmos.Table v1.0.8
 Take()で指定件数を取得可能。
 
-Package: Azure.Data.Tables v12.3.0
+2. Package: Azure.Data.Tables v12.3.0
 
 Query, QueryAsyncなど
 ＄topを含め、$filter以外のクエリオプションを引数に受け取らないため、Takeに代わる方法はない。
 
+以下、3, 4の方法であれば、1件を含む指定件数の取得が可能であるが、
+今回問い合わせはv12.3.0で１件取得する方法だとすると、お客様が期待されている回答そのものとは違うのではないか。
 
-ASP.NET Web API 2 (C#) 　ODataクエリオプションサポート
+3. ASP.NET Web API 2 (C#) 　ODataクエリオプションサポート
 
 $top
 $filter
@@ -17,7 +19,7 @@ $skip
 
 $Top オプションは、返されるエントリの最大数を指定し、$skip オプションはスキップするエントリの数を指定します。 前の例では、21 ~ 30 のエントリをフェッチします。
 
-Package: Microsoft.OData.Client v7.9.0
+4. Package: Microsoft.OData.Client v7.9.0
 DataServiceQuery<TElement> Class
 
 There are mainly 2 ways to add Query Options to a DataServiceQuery
