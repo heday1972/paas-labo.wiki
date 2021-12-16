@@ -1,3 +1,5 @@
+https://github.com/Azure/Azure-Functions/issues/1044
+
 https://www.infoq.com/news/2013/02/queryable-api/
 
 https://docs.microsoft.com/ja-jp/rest/api/storageservices/writing-linq-queries-against-the-table-service
