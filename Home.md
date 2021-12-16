@@ -27,6 +27,10 @@ There are mainly 2 ways to add Query Options to a DataServiceQuery
 Using AddQueryOption method.
 Using strongly typed C# LINQ query methods.
 
+（日本語訳）
+DataServiceQueryにクエリオプションを追加するには、主に2つの方法があります。
+AddQueryOptionメソッドを使用します。強く型付けされたC＃LINQクエリメソッドを使用します。
+
 
 
 https://github.com/Azure/Azure-Functions/issues/1044
