@@ -1,4 +1,5 @@
 Package: Microsoft.Azure.Cosmos.Table v1.0.8
+Take()で指定件数を取得可能。
 
 Package: Azure.Data.Tables v12.3.0
 
