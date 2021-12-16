@@ -1,3 +1,5 @@
+https://blog.shibayan.jp/entry/20200912/1599914957
+
 
 https://stackoverflow.com/questions/50682489/retrieve-top-n-records-from-azure-table-storage-with-net-core
 https://stackoverflow.com/questions/68772240/how-to-filter-the-query-result-for-pagination-in-tableclient-queryasync-azure
