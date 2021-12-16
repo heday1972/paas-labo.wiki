@@ -1,3 +1,27 @@
+Package: Microsoft.Azure.Cosmos.Table v1.0.8
+
+Package: Azure.Data.Tables v12.3.0
+
+ASP.NET Web API 2 (C#) 　ODataクエリオプションサポート
+
+$top
+$filter
+$orderby
+$orderby with $top
+$skip
+
+$Top オプションは、返されるエントリの最大数を指定し、$skip オプションはスキップするエントリの数を指定します。 前の例では、21 ~ 30 のエントリをフェッチします。
+
+Package: Microsoft.OData.Client v7.9.0
+DataServiceQuery<TElement> Class
+
+There are mainly 2 ways to add Query Options to a DataServiceQuery
+
+Using AddQueryOption method.
+Using strongly typed C# LINQ query methods.
+
+
+
 https://github.com/Azure/Azure-Functions/issues/1044
 
 https://www.infoq.com/news/2013/02/queryable-api/
