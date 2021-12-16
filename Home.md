@@ -1,3 +1,5 @@
+https://docs.microsoft.com/ja-jp/rest/api/storageservices/writing-linq-queries-against-the-table-service
+
 https://blog.shibayan.jp/entry/20200912/1599914957
 
 
