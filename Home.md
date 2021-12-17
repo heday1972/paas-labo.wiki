@@ -1,18 +1,10 @@
-1. お客様が既に使用している方法
-Package: Microsoft.Azure.Cosmos.Table v1.0.8
+1. Package: Microsoft.Azure.Cosmos.Table v1.0.8
 Take()で指定件数を取得可能。
 
-2. お客様が代替を検討している方法(今回問合せ)
-Package: Azure.Data.Tables v12.3.0
+2. Package: Azure.Data.Tables v12.3.0
 
 Query, QueryAsyncなど
 ＄topを含め、$filter以外のクエリオプションを引数に受け取らないため、Takeに代わる方法はない。
-
-上記以外に実現可能な方法として、下記の3, 4の方法がございます。
-以下、3, 4の方法であれば、1件を含む指定件数の取得が可能であるが、
-今回問い合わせはv12.3.0で１件取得する方法とは実装方法が異なりますので、公開情報を元にいただく必要があります。
-
-だとすると、お客様が期待されている回答そのものとは異なるのでないか。
 
 3. ASP.NET Web API 2 (C#) 　ODataクエリオプションサポート
 
