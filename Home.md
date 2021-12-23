@@ -1,3 +1,5 @@
+Web アプリケーションから BLOB へのアクセスをAZURE ADを用いて認可する
+
 Azure Active Directory を使用して BLOB へのアクセスを認可する
 https://docs.microsoft.com/ja-jp/azure/storage/blobs/authorize-access-azure-active-directory
 
