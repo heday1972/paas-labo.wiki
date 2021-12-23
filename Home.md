@@ -5,6 +5,8 @@ https://docs.microsoft.com/ja-jp/azure/storage/common/storage-auth-aad-app?tabs=
 サンプルアプリケーション
 https://github.com/Azure-Samples/storage-dotnet-azure-ad-msal
 
+サンプルアプリのサポートについては、Stack Overflowのコミュニティーで受け付けております
+Use Stack Overflow to get support from the community. Ask your questions on Stack Overflow first and browse existing issues to see if someone has asked your question before. 
 
 Azure Active Directory を使用して BLOB へのアクセスを認可する
 https://docs.microsoft.com/ja-jp/azure/storage/blobs/authorize-access-azure-active-directory
