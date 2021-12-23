@@ -2,6 +2,10 @@ Web アプリケーションから BLOB へのアクセスをAZURE ADを用い�
 ネイティブ アプリケーションまたは Web アプリケーションから BLOB またはキュー データへのアクセスを認可する
 https://docs.microsoft.com/ja-jp/azure/storage/common/storage-auth-aad-app?tabs=dotnet
 
+サンプルアプリケーション
+https://github.com/Azure-Samples/storage-dotnet-azure-ad-msal
+
+
 Azure Active Directory を使用して BLOB へのアクセスを認可する
 https://docs.microsoft.com/ja-jp/azure/storage/blobs/authorize-access-azure-active-directory
 
