@@ -1,3 +1,23 @@
+Azure Active Directory を使用して BLOB へのアクセスを認可する
+https://docs.microsoft.com/ja-jp/azure/storage/blobs/authorize-access-azure-active-directory
+
+Azure Storage では、Azure Active Directory (Azure AD) を使用して BLOB データへの要求を認可することがサポートされています。 Azure AD では、Azure ロールベースのアクセス制御 (Azure RBAC) を使用して、サービス プリンシパル (ユーザー、グループ、またはアプリケーションのサービス プリンシパルである可能性があります) にアクセス許可を付与します。 セキュリティ プリンシパルは、Azure AD によって認証されて、OAuth 2.0 トークンを返します。 その後、そのトークンを、Blob service に対する要求を認可するために使用できます。
+
+Azure Storage 内のデータへのアクセスを承認する
+https://docs.microsoft.com/ja-jp/azure/storage/common/authorize-data-access
+
+コンテナー、ディレクトリ、または BLOB のユーザー委任 SAS を .NET で作成する
+https://docs.microsoft.com/ja-jp/azure/storage/blobs/storage-blob-user-delegation-sas-create-dotnet
+
+ユーザーの委任 SAS の作成
+https://docs.microsoft.com/ja-jp/rest/api/storageservices/create-user-delegation-sas
+
+クライアントから OAuth トークンを要求する方法の詳細については、
+
+Title ： 認証フローとアプリケーションのシナリオ
+https://docs.microsoft.com/ja-jp/azure/active-directory/develop/authentication-flows-app-scenarios
+
+
 https://docs.microsoft.com/ja-jp/azure/private-link/tutorial-private-endpoint-storage-portal
 
 https://docs.microsoft.com/ja-jp/azure/storage/common/storage-private-endpoints?toc=/azure/storage/blobs/toc.json
