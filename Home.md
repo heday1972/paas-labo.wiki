@@ -2,6 +2,8 @@ https://qiita.com/m-otoguro/items/5f3df6e3ea1cada7cf5a#fn2
 
 https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.storage.blob.blobrequestoptions.disablecontentmd5validation?view=azure-dotnet-legacy
 
+https://blog.shibayan.jp/entry/20150302/1425260123
+
 Web アプリケーションから BLOB へのアクセスをAZURE ADを用いて認可する
 ネイティブ アプリケーションまたは Web アプリケーションから BLOB またはキュー データへのアクセスを認可する
 https://docs.microsoft.com/ja-jp/azure/storage/common/storage-auth-aad-app?tabs=dotnet
