@@ -1,3 +1,5 @@
+https://docs.microsoft.com/ja-jp/azure/active-directory/fundamentals/auth-oauth2
+
 http://bluearth.cocolog-nifty.com/blog/2014/07/post-3973.html
 
 https://qiita.com/m-otoguro/items/5f3df6e3ea1cada7cf5a
