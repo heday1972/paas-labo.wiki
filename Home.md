@@ -1,3 +1,9 @@
+https://docs.microsoft.com/ja-jp/azure/storage/common/storage-sas-overview#best-practices-when-using-sas
+
+https://docs.microsoft.com/ja-jp/rest/api/storageservices/create-service-sas#specifying-the-access-policy
+
+https://docs.microsoft.com/ja-jp/rest/api/storageservices/formatting-datetime-values
+
 https://docs.microsoft.com/ja-jp/azure/active-directory/fundamentals/auth-oauth2
 
 http://bluearth.cocolog-nifty.com/blog/2014/07/post-3973.html
