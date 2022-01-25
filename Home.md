@@ -1,3 +1,7 @@
+https://docs.microsoft.com/ja-jp/azure/storage/common/storage-redundancy
+
+https://pfs.nifcloud.com/navi/beginner/ha_design_pattern.htm
+
 https://strg01htkhs20220125.blob.core.windows.net/sqlserver?restype=container&comp=list&sv=2020-08-04&ss=bfqt&srt=sco&sp=rwdlacupitfx&se=9999-12-31T14:59:59Z&st=2022-01-25T10:05:19Z&spr=https&sig=IEh6t89HC6gLyoNkD%2BYNHVPdbbSGkYjVnBYv5n0nBXw%3D
 
 
