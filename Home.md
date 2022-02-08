@@ -1,4 +1,4 @@
-リージョナルVNET統合機能について - 出力経路のロックダウン(Egress　Lockdown)
+リージョナルVNET統合機能について - 出力経路のロックダウン(Egress Lockdown)
 https://www.youtube.com/watch?v=tP8uQ6WgFAM&t=2323s
 
 38分43秒から
