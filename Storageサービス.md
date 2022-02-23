@@ -1,1 +1,90 @@
-ｄｄ
+リージョナルVNET統合機能について - 出力経路のロックダウン(Egress Lockdown)
+https://www.youtube.com/watch?v=tP8uQ6WgFAM&t=2323s
+
+38分43秒から
+WEBSITE_VNET_ROUTE_ALL　= １
+
+Azure Functions のネットワークについてよく寄せられる質問
+https://docs.microsoft.com/ja-jp/azure/azure-functions/functions-networking-faq
+
+Functions で静的 IP を設定するにはどうすればいいですか?
+https://docs.microsoft.com/ja-jp/azure/azure-functions/functions-networking-faq#functions-----ip-------------------
+
+チュートリアル: Azure 仮想ネットワーク NAT ゲートウェイを使用して Azure Functions の送信 IP を制御する
+https://docs.microsoft.com/ja-jp/azure/azure-functions/functions-how-to-use-nat-gateway
+
+https://docs.microsoft.com/ja-jp/azure/azure-functions/functions-how-to-use-nat-gateway#update-function-configuration
+
+アプリケーション設定 WEBSITE_VNET_ROUTE_ALL を追加し、値を 1 に設定する必要があります。 この設定により、送信トラフィックは仮想ネットワークおよび関連する NAT ゲートウェイを通過するように強制されます。 
+
+https://docs.microsoft.com/ja-jp/azure/app-service/overview-vnet-integration
+
+関数アプリの送信 IP アドレス
+https://docs.microsoft.com/ja-jp/azure/azure-functions/ip-addresses?tabs=portal
+日本語版の翻訳ではなく、英語の原文を確かめよ
+https://docs.microsoft.com/en-us/azure/azure-functions/ip-addresses?tabs=portal
+
+https://docs.microsoft.com/ja-jp/azure/storage/common/storage-redundancy
+
+https://pfs.nifcloud.com/navi/beginner/ha_design_pattern.htm
+
+https://strg01htkhs20220125.blob.core.windows.net/sqlserver?restype=container&comp=list&sv=2020-08-04&ss=bfqt&srt=sco&sp=rwdlacupitfx&se=9999-12-31T14:59:59Z&st=2022-01-25T10:05:19Z&spr=https&sig=IEh6t89HC6gLyoNkD%2BYNHVPdbbSGkYjVnBYv5n0nBXw%3D
+
+
+https://docs.microsoft.com/ja-jp/azure/storage/common/storage-sas-overview#best-practices-when-using-sas
+
+https://docs.microsoft.com/ja-jp/rest/api/storageservices/create-service-sas#specifying-the-access-policy
+
+https://docs.microsoft.com/ja-jp/rest/api/storageservices/formatting-datetime-values
+
+https://docs.microsoft.com/ja-jp/azure/active-directory/fundamentals/auth-oauth2
+
+http://bluearth.cocolog-nifty.com/blog/2014/07/post-3973.html
+
+https://qiita.com/m-otoguro/items/5f3df6e3ea1cada7cf5a
+
+https://qiita.com/m-otoguro/items/5f3df6e3ea1cada7cf5a#fn2
+
+https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.storage.blob.blobrequestoptions.disablecontentmd5validation?view=azure-dotnet-legacy
+
+https://blog.shibayan.jp/entry/20150302/1425260123
+
+Web アプリケーションから BLOB へのアクセスをAZURE ADを用いて認可する
+ネイティブ アプリケーションまたは Web アプリケーションから BLOB またはキュー データへのアクセスを認可する
+https://docs.microsoft.com/ja-jp/azure/storage/common/storage-auth-aad-app?tabs=dotnet
+
+サンプルアプリケーション
+https://github.com/Azure-Samples/storage-dotnet-azure-ad-msal
+
+サンプルアプリのサポートについては、Stack Overflowのコミュニティーで受け付けております
+Use Stack Overflow to get support from the community. Ask your questions on Stack Overflow first and browse existing issues to see if someone has asked your question before. 
+
+Azure Active Directory を使用して BLOB へのアクセスを認可する
+https://docs.microsoft.com/ja-jp/azure/storage/blobs/authorize-access-azure-active-directory
+
+Azure Storage では、Azure Active Directory (Azure AD) を使用して BLOB データへの要求を認可することがサポートされています。 Azure AD では、Azure ロールベースのアクセス制御 (Azure RBAC) を使用して、サービス プリンシパル (ユーザー、グループ、またはアプリケーションのサービス プリンシパルである可能性があります) にアクセス許可を付与します。 セキュリティ プリンシパルは、Azure AD によって認証されて、OAuth 2.0 トークンを返します。 その後、そのトークンを、Blob service に対する要求を認可するために使用できます。
+
+Azure Storage 内のデータへのアクセスを承認する
+https://docs.microsoft.com/ja-jp/azure/storage/common/authorize-data-access
+
+コンテナー、ディレクトリ、または BLOB のユーザー委任 SAS を .NET で作成する
+https://docs.microsoft.com/ja-jp/azure/storage/blobs/storage-blob-user-delegation-sas-create-dotnet
+
+ユーザーの委任 SAS の作成
+https://docs.microsoft.com/ja-jp/rest/api/storageservices/create-user-delegation-sas
+
+クライアントから OAuth トークンを要求する方法の詳細については、
+
+Title ： 認証フローとアプリケーションのシナリオ
+https://docs.microsoft.com/ja-jp/azure/active-directory/develop/authentication-flows-app-scenarios
+
+
+https://docs.microsoft.com/ja-jp/azure/private-link/tutorial-private-endpoint-storage-portal
+
+https://docs.microsoft.com/ja-jp/azure/storage/common/storage-private-endpoints?toc=/azure/storage/blobs/toc.json
+
+
+https://docs.microsoft.com/ja-jp/learn/modules/automatic-update-of-a-webapp-using-azure-functions-and-signalr/7-exercise-host-a-static-website-using-a-storage-account
+
+https://docs.microsoft.com/ja-jp/learn/modules/secure-and-isolate-with-nsg-and-service-endpoints/
+https://docs.microsoft.com/ja-jp/learn/modules/secure-and-isolate-with-nsg-and-service-endpoints/5-exercise-vnet-service-endpoints
