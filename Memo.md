@@ -1,3 +1,6 @@
+https://dev.to/parveensingh/using-deployment-slots-with-azure-app-service-2bb4
+
+https://medium.com/devops-cloud-it-career/create-environment-with-azure-deployment-slots-2d47d15eeb3d
 
 # VS CodeでREST APIを実行する
 https://www.youtube.com/watch?v=FfwFxTQJgLk
