@@ -1,3 +1,6 @@
+https://docs.microsoft.com/ja-jp/azure/storage/blobs/data-lake-storage-query-acceleration-how-to?tabs=azure-powershell%2Cpowershell
+
+
 https://blog.shibayan.jp/entry/20200927/1601142383
 
 https://stackoverflow.com/questions/51490517/are-deployment-slots-supported-when-deploying-azure-functions-from-visual-studio
