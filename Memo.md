@@ -4,6 +4,8 @@ https://docs.microsoft.com/ja-jp/azure/storage/blobs/data-lake-storage-query-acc
 
 https://docs.microsoft.com/ja-jp/azure/storage/common/storage-rest-api-auth
 
+https://docs.microsoft.com/ja-jp/azure/storage/common/shared-key-authorization-prevent?tabs=portal
+
 
 https://blog.shibayan.jp/entry/20200927/1601142383
 
