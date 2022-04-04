@@ -3,6 +3,11 @@ https://docs.microsoft.com/ja-jp/azure/storage/blobs/data-lake-storage-query-acc
 
 https://blog.shibayan.jp/entry/20200927/1601142383
 
+
+https://docs.microsoft.com/ja-jp/rest/api/storageservices/common-rest-api-error-codes
+
+
+
 https://stackoverflow.com/questions/51490517/are-deployment-slots-supported-when-deploying-azure-functions-from-visual-studio
 
 https://dev.to/parveensingh/using-deployment-slots-with-azure-app-service-2bb4
