@@ -2,6 +2,8 @@ https://docs.microsoft.com/ja-jp/azure/storage/blobs/data-lake-storage-query-acc
 
 https://docs.microsoft.com/ja-jp/azure/storage/blobs/data-lake-storage-query-acceleration-how-to?tabs=azure-powershell%2Cpowershell
 
+https://docs.microsoft.com/ja-jp/azure/storage/common/storage-rest-api-auth
+
 
 https://blog.shibayan.jp/entry/20200927/1601142383
 
