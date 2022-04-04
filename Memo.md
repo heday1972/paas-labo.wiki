@@ -1,3 +1,5 @@
+https://blog.shibayan.jp/entry/20200927/1601142383
+
 https://stackoverflow.com/questions/51490517/are-deployment-slots-supported-when-deploying-azure-functions-from-visual-studio
 
 https://dev.to/parveensingh/using-deployment-slots-with-azure-app-service-2bb4
