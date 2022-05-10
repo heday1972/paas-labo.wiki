@@ -1,3 +1,5 @@
+https://blog.shibayan.jp/entry/20140708/1404745200
+
 https://blog.excite.co.jp/exdev/28825662/
 
 https://docs.microsoft.com/ja-jp/azure/storage/blobs/data-lake-storage-query-acceleration
