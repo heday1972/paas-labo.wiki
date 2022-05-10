@@ -1,3 +1,5 @@
+https://blog.excite.co.jp/exdev/28825662/
+
 https://docs.microsoft.com/ja-jp/azure/storage/blobs/data-lake-storage-query-acceleration
 
 https://docs.microsoft.com/ja-jp/azure/storage/blobs/data-lake-storage-query-acceleration-how-to?tabs=azure-powershell%2Cpowershell
