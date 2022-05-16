@@ -1,3 +1,7 @@
+https://docs.microsoft.com/ja-jp/azure/storage/blobs/archive-rehydrate-handle-event
+
+https://docs.microsoft.com/ja-jp/azure/event-grid/event-schema
+
 https://docs.microsoft.com/en-us/rest/api/storageservices/datalakestoragegen2/path/update
 
 https://docs.microsoft.com/ja-jp/dotnet/api/azure.messaging.eventgrid.systemevents.storageblobcreatedeventdata?view=azure-dotnet
