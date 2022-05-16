@@ -1,3 +1,14 @@
+https://docs.microsoft.com/en-us/rest/api/storageservices/datalakestoragegen2/path/update
+
+https://docs.microsoft.com/ja-jp/dotnet/api/azure.messaging.eventgrid.systemevents.storageblobcreatedeventdata?view=azure-dotnet
+
+https://docs.microsoft.com/ja-jp/azure/event-grid/receive-events
+
+https://docs.microsoft.com/ja-jp/azure/storage/blobs/data-lake-storage-events
+
+https://stackoverflow.com/questions/58735874/data-factory-data-lake-file-created-event-trigger-fires-twice
+
+https://github.com/Azure/Azure-DataFactory/issues/152
 
 https://docs.microsoft.com/ja-jp/azure/storage/common/storage-redundancy
 
