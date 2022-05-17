@@ -1,3 +1,5 @@
+https://github.com/Azure/azure-storage-net/blob/b0d47bfd4c1c0dcbe60eaf373e2977cd7405aa5f/Lib/ClassLibraryCommon/Blob/CloudBlockBlob.cs#L3106
+
 https://github.com/Azure/azure-storage-net/blob/b0d47bfd4c1c0dcbe60eaf373e2977cd7405aa5f/Lib/ClassLibraryCommon/Blob/BlobWriteStream.cs#L66
 
 https://github.com/Azure/azure-storage-net/blob/b0d47bfd4c1c0dcbe60eaf373e2977cd7405aa5f/Lib/WindowsRuntime/Blob/CloudBlockBlob.cs
