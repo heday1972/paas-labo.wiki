@@ -1,3 +1,5 @@
+https://docs.microsoft.com/ja-jp/azure/azure-resource-manager/bicep/quickstart-create-template-specs?tabs=azure-powershell
+
 https://docs.microsoft.com/en-us/samples/azure/azbulksetblobtier/azbulksetblobtier/
 
 https://github.com/Azure/azure-storage-net/blob/b0d47bfd4c1c0dcbe60eaf373e2977cd7405aa5f/Lib/ClassLibraryCommon/Blob/BlobWriteStream.cs#L372
