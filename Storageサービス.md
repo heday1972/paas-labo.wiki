@@ -1,3 +1,5 @@
+https://docs.microsoft.com/ja-jp/dotnet/api/system.windows.forms.application.doevents?view=windowsdesktop-6.0
+
 https://tutorialmore.com/questions-1666125.htm
 
 https://docs.microsoft.com/ja-jp/azure/azure-resource-manager/bicep/quickstart-create-template-specs?tabs=azure-powershell
