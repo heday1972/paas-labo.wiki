@@ -1,3 +1,5 @@
+https://tutorialmore.com/questions-1666125.htm
+
 https://docs.microsoft.com/ja-jp/azure/azure-resource-manager/bicep/quickstart-create-template-specs?tabs=azure-powershell
 
 https://docs.microsoft.com/en-us/samples/azure/azbulksetblobtier/azbulksetblobtier/
