@@ -1,3 +1,5 @@
+https://docs.microsoft.com/ja-jp/troubleshoot/azure/active-directory/cannot-run-scripts-powershell
+
 https://docs.microsoft.com/en-us/answers/questions/430539/access-on-premise-active-directory-from-azure-func.html
 
 https://docs.microsoft.com/ja-jp/dotnet/api/system.windows.forms.application.doevents?view=windowsdesktop-6.0
