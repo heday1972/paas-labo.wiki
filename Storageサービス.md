@@ -1,3 +1,13 @@
+https://azure.microsoft.com/ja-jp/features/storage-explorer/#features
+
+https://docs.microsoft.com/ja-jp/azure/vs-azure-tools-storage-explorer-files
+
+https://docs.microsoft.com/ja-jp/azure/storage/files/storage-how-to-use-files-windows
+
+https://docs.microsoft.com/ja-jp/azure/storage/files/storage-files-identity-auth-active-directory-enable
+
+https://docs.microsoft.com/ja-jp/azure/storage/files/storage-files-introduction
+
 https://docs.microsoft.com/en-us/answers/questions/430539/access-on-premise-active-directory-from-azure-func.html
 
 https://wintellisys.com/use-azure-function-to-start-azure-automation-runbook/
