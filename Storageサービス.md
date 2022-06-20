@@ -1,3 +1,5 @@
+https://docs.microsoft.com/ja-jp/azure/security/fundamentals/encryption-models#client-encryption-model
+
 https://docs.microsoft.com/ja-jp/azure/security/fundamentals/encryption-overview
 
 https://www.cloudou.net/storage/blob002/
