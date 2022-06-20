@@ -1,3 +1,5 @@
+https://docs.microsoft.com/ja-jp/azure/security/fundamentals/encryption-overview
+
 https://www.cloudou.net/storage/blob002/
 
 https://azure.microsoft.com/ja-jp/features/storage-explorer/#features
