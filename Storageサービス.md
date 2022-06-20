@@ -1,3 +1,5 @@
+https://docs.microsoft.com/ja-jp/azure/storage/blobs/storage-encrypt-decrypt-blobs-key-vault?tabs=dotnet#overview-of-client-side-encryption
+
 https://docs.microsoft.com/ja-jp/azure/security/fundamentals/encryption-atrest#azure-storage
 
 https://docs.microsoft.com/ja-jp/azure/security/fundamentals/encryption-models#client-encryption-model
