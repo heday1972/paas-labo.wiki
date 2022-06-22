@@ -1,3 +1,5 @@
+https://techcommunity.microsoft.com/t5/azure-developer-community-blog/introducing-microsoft-dev-box/ba-p/3412063
+
 https://docs.microsoft.com/ja-jp/dotnet/maui/what-is-maui
 
 PowerShell,CLIについては、シェルのログインユーザーに依存するため？マネージドIDによる暗号化となっている？　サーバー側暗号化方式にあたる？
