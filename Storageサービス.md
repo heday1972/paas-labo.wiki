@@ -1,3 +1,5 @@
+https://youtu.be/u14lTOlbd6o
+
 https://techcommunity.microsoft.com/t5/azure-developer-community-blog/introducing-microsoft-dev-box/ba-p/3412063
 
 https://docs.microsoft.com/ja-jp/dotnet/maui/what-is-maui
