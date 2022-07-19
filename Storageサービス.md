@@ -1,3 +1,6 @@
+https://info.microsoft.com/JA-AzureApp-WBNR-FY20-04Apr-29-AzureAppInnovationMeetAzureforDevelopers-SRDEM19303_LP02OnDemandRegistration-ForminBody.html
+サーバーレスの API を安全に公開しよう！ 【ウェブ セミナー】
+
 Power Apps + Azure APIM で機能拡張
 
 https://www.youtube.com/watch?v=fx_45sBHXYQ
