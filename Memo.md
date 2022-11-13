@@ -1,3 +1,6 @@
+https://learn.microsoft.com/ja-jp/azure/azure-functions/functions-bindings-storage-blob-trigger?tabs=in-process%2Cextensionv5&pivots=programming-language-javascript#hostjson-properties
+
+
 https://github.com/Azure/azure-webjobs-sdk/issues/2387
 
 https://stackoverflow.com/questions/63901828/azure-blob-trigger-function-for-data-lake-gen-2
