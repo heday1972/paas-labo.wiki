@@ -1,3 +1,5 @@
+https://stackoverflow.com/questions/63901828/azure-blob-trigger-function-for-data-lake-gen-2
+
 https://blog.shibayan.jp/entry/20140708/1404745200
 
 https://blog.excite.co.jp/exdev/28825662/
