@@ -1,3 +1,17 @@
+https://learn.microsoft.com/ja-jp/azure/cosmos-db/nosql/performance-tips-dotnet-sdk-v3?tabs=trace-net-core
+
+https://learn.microsoft.com/ja-jp/azure/azure-functions/event-driven-scaling
+
+https://learn.microsoft.com/ja-jp/azure/azure-functions/functions-best-practices?tabs=csharp
+
+https://learn.microsoft.com/ja-jp/azure/architecture/antipatterns/improper-instantiation/
+
+https://learn.microsoft.com/ja-jp/azure/azure-functions/manage-connections?tabs=csharp
+
+https://learn.microsoft.com/ja-jp/azure/architecture/framework/mission-critical/mission-critical-networking-connectivity
+
+https://qiita.com/kanatatsu64/items/cf4c17d772f7273b9225
+
 https://learn.microsoft.com/ja-jp/azure/azure-functions/functions-bindings-storage-blob-trigger?tabs=in-process%2Cextensionv5&pivots=programming-language-javascript#hostjson-properties
 
 
