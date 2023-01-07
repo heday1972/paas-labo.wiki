@@ -1,3 +1,5 @@
+https://youtu.be/yNowq1VNPFs
+
 https://learn.microsoft.com/ja-jp/azure/cosmos-db/nosql/performance-tips-dotnet-sdk-v3?tabs=trace-net-core
 
 https://learn.microsoft.com/ja-jp/azure/azure-functions/event-driven-scaling
