@@ -1,3 +1,5 @@
+https://www.microsoft.com/ja-jp/services/professional-supportqa.aspx#coreui-banner-mrfpap2
+
 https://learn.microsoft.com/ja-jp/azure/app-service/overview-authentication-authorization
 
 https://jpazpaas.github.io/blog/2018/09/14/functions-appservice-auth.html
