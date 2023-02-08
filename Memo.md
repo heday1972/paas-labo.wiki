@@ -4,6 +4,8 @@ https://jpazpaas.github.io/blog/2018/09/14/functions-appservice-auth.html
 
 https://qiita.com/tsukashusan/items/239bfa161dbc958f7232
 
+https://learn.microsoft.com/ja-jp/azure/azure-functions/functions-develop-vs?tabs=in-process
+
 https://blog.shibayan.jp/entry/20220502/1651427253
 
 https://docs.snowflake.com/ja/sql-reference/external-functions-creating-azure-ui-remote-service.html
