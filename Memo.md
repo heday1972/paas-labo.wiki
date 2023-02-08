@@ -4,6 +4,8 @@ https://jpazpaas.github.io/blog/2018/09/14/functions-appservice-auth.html
 
 https://qiita.com/tsukashusan/items/239bfa161dbc958f7232
 
+https://docs.snowflake.com/ja/sql-reference/external-functions-creating-azure-ui-remote-service.html
+
 https://youtu.be/yNowq1VNPFs
 
 https://learn.microsoft.com/ja-jp/azure/cosmos-db/nosql/performance-tips-dotnet-sdk-v3?tabs=trace-net-core
