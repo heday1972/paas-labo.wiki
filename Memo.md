@@ -10,7 +10,7 @@ https://blog.shibayan.jp/entry/20220502/1651427253
 
 https://docs.snowflake.com/ja/sql-reference/external-functions-creating-azure-ui-remote-service.html
 
-
+https://zenn.dev/microsoft/articles/az-apim-adauth?redirected=1
 
 https://youtu.be/yNowq1VNPFs
 
