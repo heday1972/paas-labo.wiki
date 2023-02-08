@@ -1,3 +1,5 @@
+https://learn.microsoft.com/ja-jp/azure/app-service/overview-authentication-authorization
+
 https://jpazpaas.github.io/blog/2018/09/14/functions-appservice-auth.html
 
 https://qiita.com/tsukashusan/items/239bfa161dbc958f7232
