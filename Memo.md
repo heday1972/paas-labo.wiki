@@ -1,3 +1,5 @@
+https://qiita.com/tsukashusan/items/239bfa161dbc958f7232
+
 https://youtu.be/yNowq1VNPFs
 
 https://learn.microsoft.com/ja-jp/azure/cosmos-db/nosql/performance-tips-dotnet-sdk-v3?tabs=trace-net-core
