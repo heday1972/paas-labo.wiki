@@ -1,3 +1,9 @@
+https://learn.microsoft.com/ja-jp/aspnet/core/fundamentals/logging/?view=aspnetcore-7.0
+
+https://itpfdoc.hitachi.co.jp/manuals/link/cosmi_v0870/APWK/EU310568.HTM
+
+https://atmarkit.itmedia.co.jp/ait/spv/0705/24/news133_2.html
+
 https://www.microsoft.com/ja-jp/services/professional-supportqa.aspx#coreui-banner-mrfpap2
 
 https://learn.microsoft.com/ja-jp/azure/app-service/overview-authentication-authorization
