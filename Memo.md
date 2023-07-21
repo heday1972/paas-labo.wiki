@@ -1,3 +1,12 @@
+Container
+
+https://learn.microsoft.com/ja-jp/users/14288342/collections/z6dnhm8d3po7zw?sharingId=9869D6998E732ADB
+
+https://learn.microsoft.com/ja-jp/shows/docker-and-net-core-101/
+
+https://learn.microsoft.com/ja-jp/users/14288342/collections/ewdeamz6rrq6m3
+
+
 https://learn.microsoft.com/ja-jp/aspnet/core/fundamentals/logging/?view=aspnetcore-7.0
 
 https://itpfdoc.hitachi.co.jp/manuals/link/cosmi_v0870/APWK/EU310568.HTM
