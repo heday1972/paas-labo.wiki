@@ -1,3 +1,7 @@
+新人向け
+https://youtu.be/OogiYJ4ogtY?si=vdNvpZGGhgcLvvyP
+
+
 Container
 
 https://learn.microsoft.com/ja-jp/users/14288342/collections/z6dnhm8d3po7zw?sharingId=9869D6998E732ADB
