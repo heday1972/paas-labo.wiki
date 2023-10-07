@@ -1,42 +1,55 @@
 Docker コンテナー入門
+
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=415s
 (6分55秒〜8分14秒)
 
 仮想マシンとコンテナーの違い
+
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=494s
 (8分14秒〜9分19秒)
 
 Kubernates
+
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=559s
 (9分19秒〜10分37秒)
 
 Azure コンテナー関連サービス
+
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=637s
 (10分37秒〜11分35秒)
 
 AKS
+
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=695s
 (11分35秒〜18分37秒)
 
 Azure Container Apps
+
 Dapr 経由で通信する pythonコンテナーアプリ、node.jsコンテナーアプリのデモ
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=1117s
 (18分37秒〜24分11秒)
 
 Azure Spring Cloud
+
 Springフレームワーク、Azure Spring Cloudのデモ
+
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=1451s
 (24分11秒〜29分20秒)
 
 DevOpsの概要
+
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=1117s
 (18分37秒〜10分37秒)
 
-DevOpsのツールって、GitHub と Azure DevOps のそれぞれで似たような機能があって分かりにくい。似たような機能を比較しつつ概要を理解する 
+DevOpsのツールって、GitHub と Azure DevOps のそれぞれで似たような機能があって分かりにくい。
+
+似たような機能を比較しつつ概要を理解する 
+
 https://www.youtube.com/watch?v=MOY_swYqCMA&t=411s
 (6分51秒〜11分57秒)
 
 GitHub Enterprise の概要
+
 https://www.youtube.com/watch?v=MOY_swYqCMA&t=717s
 (11分57秒〜14分08秒)
 
@@ -45,41 +58,56 @@ https://www.youtube.com/watch?v=MOY_swYqCMA&t=848s
 (14分08秒〜14分53秒)
 
 Dependabot
+
 GitHub における脆弱性のあるコンポーネントの監視
+
 依存関係の管理
+
 https://www.youtube.com/watch?v=MOY_swYqCMA&t=893s
 (14分53秒〜17分50秒)
 
 Azure DevOps Starter を使った ASP.NETアプリ、Java のコンテナアプリの CI/CDのセットアップ
+
 https://www.youtube.com/watch?v=MOY_swYqCMA&t=1070s
 (17分50秒〜25分30秒)
 
 
-
-新人向け
-
-3分30秒〜10分
-https://youtu.be/OogiYJ4ogtY&t=210s
 App Service へのコンテナーのデプロイのデモ
+
+https://youtu.be/OogiYJ4ogtY&t=210s
+
+(3分30秒〜10分)
+
 Gitでのコードの管理、コンテナーレジストリでのコンテナーイメージ管理、デプロイメントスロットを使ったABテスト、ダウンタイムなしでの更新など、アプリケーションの正常性監視、リモートデバッグ
+
 Docker イメージのビルド、コンテナーレジストリーへの Docker イメージのプッシュ、
 
-14分16秒〜21分30秒
-https://youtu.be/OogiYJ4ogtY&t=854s
+
 Azure Functionsの概要
 
-21分30秒〜22分30秒
-https://youtu.be/OogiYJ4ogtY&t=1290s
+https://youtu.be/OogiYJ4ogtY&t=854s
+(14分16秒〜21分30秒)
+
 Durable Functions とは
 
+https://youtu.be/OogiYJ4ogtY&t=1290s
+(21分30秒〜22分30秒)
 
-22分30秒〜23分45秒
+
+Azure Functions のカスタムハンドラー
+
 https://youtu.be/OogiYJ4ogtY&t=1350s
+(22分30秒〜23分45秒)
+
 Azure Functions のカスタムハンドラーを使うと、サポートされていない言語やランタイムを使って Azure Functions を実行できます。
 
-Static Web App 23分45秒〜30分
+Static Web App
+
 https://youtu.be/OogiYJ4ogtY&t=1425s
+(23分45秒〜30分)
+
 グローバルホスティング、API統合、静的コンテンツの反映をGithub リポジトリーへのプルリクと連動できるCI/CD連携のしくみなど
+
 https://youtu.be/OogiYJ4ogtY?si=vdNvpZGGhgcLvvyP
 
 
