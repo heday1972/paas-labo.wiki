@@ -89,6 +89,19 @@ https://www.youtube.com/watch?v=LC-Q4yf-V7g&t=167s
 
 
 
+プライベートエンドポイント
+
+https://www.youtube.com/watch?v=LC-Q4yf-V7g&t=1022s
+
+(17分02秒〜10分37秒)
+
+プライベートエンドポイントを使って PaaS リソースへのセキュリティ(アクセス)を保護する
+
+
+
+
+
+
 App Service へのコンテナーのデプロイのデモ
 
 https://youtu.be/OogiYJ4ogtY&t=210s
