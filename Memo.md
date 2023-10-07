@@ -1,14 +1,26 @@
 新人向け
 
 3分30秒〜10分
+https://youtu.be/OogiYJ4ogtY&t=210s
 App Service へのコンテナーのデプロイのデモ
 Gitでのコードの管理、コンテナーレジストリでのコンテナーイメージ管理、デプロイメントスロットを使ったABテスト、ダウンタイムなしでの更新など、アプリケーションの正常性監視、リモートデバッグ
 Docker イメージのビルド、コンテナーレジストリーへの Docker イメージのプッシュ、
 
+14分16秒〜21分30秒
+https://youtu.be/OogiYJ4ogtY&t=854s
+Azure Functionsの概要
+
+21分30秒〜22分30秒
+https://youtu.be/OogiYJ4ogtY&t=1290s
+Durable Functions とは
+
+
 22分30秒〜23分45秒
+https://youtu.be/OogiYJ4ogtY&t=1350s
 Azure Functions のカスタムハンドラーを使うと、サポートされていない言語やランタイムを使って Azure Functions を実行できます。
 
 Static Web App 23分45秒〜30分
+https://youtu.be/OogiYJ4ogtY&t=1425s
 グローバルホスティング、API統合、静的コンテンツの反映をGithub リポジトリーへのプルリクと連動できるCI/CD連携のしくみなど
 https://youtu.be/OogiYJ4ogtY?si=vdNvpZGGhgcLvvyP
 
