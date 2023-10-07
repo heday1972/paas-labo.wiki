@@ -1,3 +1,44 @@
+Docker コンテナー入門
+6分55秒〜8分14秒
+https://www.youtube.com/watch?v=yNowq1VNPFs&t=415s
+
+8分14秒〜9分19秒
+仮想マシンとコンテナーの違い
+https://www.youtube.com/watch?v=yNowq1VNPFs&t=494s
+
+9分19秒〜10分37秒
+Kubernates
+https://www.youtube.com/watch?v=yNowq1VNPFs&t=559s
+
+10分37秒〜11分35秒
+Azure コンテナー関連サービス
+https://www.youtube.com/watch?v=yNowq1VNPFs&t=637s
+
+11分35秒〜18分37秒
+AKS
+https://www.youtube.com/watch?v=yNowq1VNPFs&t=695s
+
+18分37秒〜24分11秒
+Azure Container Apps
+Dapr 経由で通信する pythonコンテナーアプリ、node.jsコンテナーアプリのデモ
+https://www.youtube.com/watch?v=yNowq1VNPFs&t=1117s
+
+24分11秒〜29分20秒
+Azure Spring Cloud
+Springフレームワーク、Azure Spring Cloudのデモ
+https://www.youtube.com/watch?v=yNowq1VNPFs&t=1451s
+
+18分37秒〜10分37秒
+Azure Container Apps
+https://www.youtube.com/watch?v=yNowq1VNPFs&t=1117s
+
+18分37秒〜10分37秒
+Azure Container Apps
+https://www.youtube.com/watch?v=yNowq1VNPFs&t=1117s
+
+
+
+
 新人向け
 
 3分30秒〜10分
