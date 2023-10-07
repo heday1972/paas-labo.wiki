@@ -8,6 +8,10 @@ https://www.youtube.com/watch?v=yNowq1VNPFs&t=415s
 https://www.youtube.com/watch?v=VpL3E7vDrQY&t=62s
 (1分02秒〜)
 
+デモ：Visual Studio Code Docker 拡張を使用した Web アプリのコンテナ化と Azure Container App へのデプロイ
+https://www.youtube.com/watch?v=VpL3E7vDrQY&t=1200s
+(20分00秒〜)
+
 
 
 仮想マシンとコンテナーの違い
