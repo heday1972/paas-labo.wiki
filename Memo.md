@@ -72,6 +72,23 @@ https://www.youtube.com/watch?v=MOY_swYqCMA&t=1070s
 (17分50秒〜25分30秒)
 
 
+Azure DevOpsの概要
+
+https://www.youtube.com/watch?v=ug22Y4vRiTI&t=427s
+(7分7秒〜10分37秒)
+
+
+
+Azure ネットワークの概要
+
+https://www.youtube.com/watch?v=LC-Q4yf-V7g&t=167s
+
+(2分47秒〜10分37秒)
+
+仮想ネットワーク(VNET), サブネット
+
+
+
 App Service へのコンテナーのデプロイのデモ
 
 https://youtu.be/OogiYJ4ogtY&t=210s
