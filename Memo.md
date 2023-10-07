@@ -40,11 +40,15 @@ https://www.youtube.com/watch?v=MOY_swYqCMA&t=411s
 GitHub Enterprise の概要
 https://www.youtube.com/watch?v=MOY_swYqCMA&t=717s
 
-14分08秒〜14分08秒
+14分08秒〜14分53秒
 GitHub Copilot の概要
 https://www.youtube.com/watch?v=MOY_swYqCMA&t=848s
 
-
+14分53秒〜14分08秒
+Dependabot
+GitHub における脆弱性のあるコンポーネントの監視
+依存関係の管理
+https://www.youtube.com/watch?v=MOY_swYqCMA&t=893s
 
 
 新人向け
