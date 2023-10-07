@@ -3,6 +3,13 @@ Docker コンテナー入門
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=415s
 (6分55秒〜8分14秒)
 
+
+コンテナーとは
+https://www.youtube.com/watch?v=VpL3E7vDrQY&t=62s
+(1分02秒〜)
+
+
+
 仮想マシンとコンテナーの違い
 
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=494s
