@@ -29,12 +29,20 @@ Springフレームワーク、Azure Spring Cloudのデモ
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=1451s
 
 18分37秒〜10分37秒
-Azure Container Apps
+DevOpsの概要
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=1117s
 
-18分37秒〜10分37秒
-Azure Container Apps
-https://www.youtube.com/watch?v=yNowq1VNPFs&t=1117s
+6分51秒〜11分57秒
+DevOpsのツールって、GitHub と Azure DevOps のそれぞれで似たような機能があって分かりにくい。似たような機能を比較しつつ概要を理解する 
+https://www.youtube.com/watch?v=MOY_swYqCMA&t=411s
+
+11分57秒〜14分08秒
+GitHub Enterprise の概要
+https://www.youtube.com/watch?v=MOY_swYqCMA&t=717s
+
+14分08秒〜14分08秒
+GitHub Copilot の概要
+https://www.youtube.com/watch?v=MOY_swYqCMA&t=848s
 
 
 
