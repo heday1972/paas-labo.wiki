@@ -149,6 +149,21 @@ https://youtu.be/OogiYJ4ogtY&t=1425s
 https://youtu.be/OogiYJ4ogtY?si=vdNvpZGGhgcLvvyP
 
 
+
+Azure Monitor の概要
+
+https://www.youtube.com/watch?v=qa9-efToy1w&t=138s
+(2分18秒〜)
+
+
+
+
+
+
+
+
+
+
 Container
 
 https://learn.microsoft.com/ja-jp/users/14288342/collections/z6dnhm8d3po7zw?sharingId=9869D6998E732ADB
