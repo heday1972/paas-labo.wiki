@@ -44,11 +44,16 @@ https://www.youtube.com/watch?v=MOY_swYqCMA&t=717s
 GitHub Copilot の概要
 https://www.youtube.com/watch?v=MOY_swYqCMA&t=848s
 
-14分53秒〜14分08秒
+14分53秒〜17分50秒
 Dependabot
 GitHub における脆弱性のあるコンポーネントの監視
 依存関係の管理
 https://www.youtube.com/watch?v=MOY_swYqCMA&t=893s
+
+17分50秒〜25分30秒
+Azure DevOps Starter を使った ASP.NETアプリ、Java のコンテナアプリの CI/CDのセットアップ
+https://www.youtube.com/watch?v=MOY_swYqCMA&t=1070s
+
 
 
 新人向け
