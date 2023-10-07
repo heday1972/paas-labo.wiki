@@ -83,7 +83,7 @@ Azure ネットワークの概要
 
 https://www.youtube.com/watch?v=LC-Q4yf-V7g&t=167s
 
-(2分47秒〜10分37秒)
+(2分47秒〜)
 
 仮想ネットワーク(VNET), サブネット
 
@@ -93,9 +93,17 @@ https://www.youtube.com/watch?v=LC-Q4yf-V7g&t=167s
 
 https://www.youtube.com/watch?v=LC-Q4yf-V7g&t=1022s
 
-(17分02秒〜10分37秒)
+(17分02秒〜)
 
 プライベートエンドポイントを使って PaaS リソースへのセキュリティ(アクセス)を保護する
+
+
+
+ネットワーク監視
+
+https://www.youtube.com/watch?v=LC-Q4yf-V7g&t=1488s
+
+(24分48秒〜)
 
 
 
