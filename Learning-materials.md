@@ -1,10 +1,10 @@
-Docker コンテナー入門
+# Docker コンテナー入門
 
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=415s
 (6分55秒〜8分14秒)
 
 
-コンテナーとは
+# コンテナーとは
 https://www.youtube.com/watch?v=VpL3E7vDrQY&t=62s
 (1分02秒〜)
 
@@ -14,7 +14,7 @@ https://www.youtube.com/watch?v=VpL3E7vDrQY&t=1200s
 
 
 
-仮想マシンとコンテナーの違い
+# 仮想マシンとコンテナーの違い
 
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=494s
 (8分14秒〜9分19秒)
@@ -24,46 +24,46 @@ Kubernates
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=559s
 (9分19秒〜10分37秒)
 
-Azure コンテナー関連サービス
+# Azure コンテナー関連サービス
 
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=637s
 (10分37秒〜11分35秒)
 
-AKS
+# AKS
 
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=695s
 (11分35秒〜18分37秒)
 
-Azure Container Apps
+# Azure Container Apps
 
 Dapr 経由で通信する pythonコンテナーアプリ、node.jsコンテナーアプリのデモ
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=1117s
 (18分37秒〜24分11秒)
 
-Azure Container Apps　とは
+# Azure Container Apps　とは
 
 https://www.youtube.com/watch?v=Z2h7AE9--mk
 
 
 
-Azure Container Apps デモ
+# Azure Container Apps デモ
 
 https://www.youtube.com/watch?v=Z2h7AE9--mk&t=900s
 
 Azure Spring Cloud
 
-Springフレームワーク、Azure Spring Cloudのデモ
+# Springフレームワーク、Azure Spring Cloudのデモ
 
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=1451s
 (24分11秒〜29分20秒)
 
 
-Azure Spring App
+# Azure Spring App
 
 https://www.youtube.com/watch?v=Lj249yT9LpE&t=60s
 
 
-DevOpsの概要
+# DevOpsの概要
 
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=1117s
 (18分37秒〜10分37秒)
@@ -80,11 +80,11 @@ GitHub Enterprise の概要
 https://www.youtube.com/watch?v=MOY_swYqCMA&t=717s
 (11分57秒〜14分08秒)
 
-GitHub Copilot の概要
+# GitHub Copilot の概要
 https://www.youtube.com/watch?v=MOY_swYqCMA&t=848s
 (14分08秒〜14分53秒)
 
-Dependabot
+# Dependabot
 
 GitHub における脆弱性のあるコンポーネントの監視
 
@@ -99,14 +99,14 @@ https://www.youtube.com/watch?v=MOY_swYqCMA&t=1070s
 (17分50秒〜25分30秒)
 
 
-Azure DevOpsの概要
+# Azure DevOpsの概要
 
 https://www.youtube.com/watch?v=ug22Y4vRiTI&t=427s
 (7分7秒〜10分37秒)
 
 
 
-Azure ネットワークの概要
+# Azure ネットワークの概要
 
 https://www.youtube.com/watch?v=LC-Q4yf-V7g&t=167s
 
@@ -116,7 +116,7 @@ https://www.youtube.com/watch?v=LC-Q4yf-V7g&t=167s
 
 
 
-プライベートエンドポイント
+# プライベートエンドポイント
 
 https://www.youtube.com/watch?v=LC-Q4yf-V7g&t=1022s
 
@@ -126,7 +126,7 @@ https://www.youtube.com/watch?v=LC-Q4yf-V7g&t=1022s
 
 
 
-ネットワーク監視
+# ネットワーク監視
 
 https://www.youtube.com/watch?v=LC-Q4yf-V7g&t=1488s
 
@@ -134,16 +134,17 @@ https://www.youtube.com/watch?v=LC-Q4yf-V7g&t=1488s
 
 
 
-Azure Functions 概要
+# Azure Functions 概要
 
 https://www.youtube.com/watch?v=-KWO94i9tqo&t=72s
 
-Azure Funcsions での　Java アプリの実行
+
+# Azure Funcsions での　Java アプリの実行
 
 https://www.youtube.com/watch?v=-KWO94i9tqo&t=662s
 
 
-App Service へのコンテナーのデプロイのデモ
+# App Service へのコンテナーのデプロイのデモ
 
 https://youtu.be/OogiYJ4ogtY&t=210s
 
@@ -154,12 +155,12 @@ Gitでのコードの管理、コンテナーレジストリでのコンテナ�
 Docker イメージのビルド、コンテナーレジストリーへの Docker イメージのプッシュ、
 
 
-Azure App Service の概要
+# Azure App Service の概要
 
 https://www.youtube.com/watch?v=8so18Qp-IMo&t=502s
 
 
-App Service 上のJava アプリ
+# App Service 上のJava アプリ
 
 https://www.youtube.com/watch?v=8so18Qp-IMo&t=1652s
 
@@ -170,7 +171,8 @@ https://www.youtube.com/watch?v=8so18Qp-IMo&t=1652s
 https://youtu.be/OogiYJ4ogtY&t=854s
 (14分16秒〜21分30秒)
 
-Durable Functions とは
+
+# Durable Functions とは
 
 https://youtu.be/OogiYJ4ogtY&t=1290s
 (21分30秒〜22分30秒)
@@ -205,8 +207,10 @@ https://www.youtube.com/watch?v=qa9-efToy1w&t=138s
 
 https://youtu.be/yNowq1VNPFs
 
+
 # VS CodeでREST APIを実行する
 https://www.youtube.com/watch?v=FfwFxTQJgLk
+
 
 # VS　CodeでGitHubのWikiを編集する
 https://note.mersy418.com/article/vscode-github-wiki-markdown
