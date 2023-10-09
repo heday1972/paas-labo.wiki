@@ -8,6 +8,7 @@ https://www.youtube.com/watch?v=yNowq1VNPFs&t=415s
 https://www.youtube.com/watch?v=VpL3E7vDrQY&t=62s
 (1分02秒〜)
 
+
 デモ：Visual Studio Code Docker 拡張を使用した Web アプリのコンテナ化と Azure Container App へのデプロイ
 https://www.youtube.com/watch?v=VpL3E7vDrQY&t=1200s
 (20分00秒〜)
@@ -19,26 +20,31 @@ https://www.youtube.com/watch?v=VpL3E7vDrQY&t=1200s
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=494s
 (8分14秒〜9分19秒)
 
-Kubernates
+
+# Kubernates
 
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=559s
 (9分19秒〜10分37秒)
+
 
 # Azure コンテナー関連サービス
 
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=637s
 (10分37秒〜11分35秒)
 
+
 # AKS
 
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=695s
 (11分35秒〜18分37秒)
+
 
 # Azure Container Apps
 
 Dapr 経由で通信する pythonコンテナーアプリ、node.jsコンテナーアプリのデモ
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=1117s
 (18分37秒〜24分11秒)
+
 
 # Azure Container Apps　とは
 
@@ -50,9 +56,10 @@ https://www.youtube.com/watch?v=Z2h7AE9--mk
 
 https://www.youtube.com/watch?v=Z2h7AE9--mk&t=900s
 
-Azure Spring Cloud
 
-# Springフレームワーク、Azure Spring Cloudのデモ
+# Azure Spring Cloud
+
+Springフレームワーク、Azure Spring Cloudのデモ
 
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=1451s
 (24分11秒〜29分20秒)
@@ -75,7 +82,8 @@ DevOpsのツールって、GitHub と Azure DevOps のそれぞれで似たよ�
 https://www.youtube.com/watch?v=MOY_swYqCMA&t=411s
 (6分51秒〜11分57秒)
 
-GitHub Enterprise の概要
+
+# GitHub Enterprise の概要
 
 https://www.youtube.com/watch?v=MOY_swYqCMA&t=717s
 (11分57秒〜14分08秒)
@@ -83,6 +91,7 @@ https://www.youtube.com/watch?v=MOY_swYqCMA&t=717s
 # GitHub Copilot の概要
 https://www.youtube.com/watch?v=MOY_swYqCMA&t=848s
 (14分08秒〜14分53秒)
+
 
 # Dependabot
 
@@ -93,7 +102,8 @@ GitHub における脆弱性のあるコンポーネントの監視
 https://www.youtube.com/watch?v=MOY_swYqCMA&t=893s
 (14分53秒〜17分50秒)
 
-Azure DevOps Starter を使った ASP.NETアプリ、Java のコンテナアプリの CI/CDのセットアップ
+
+# Azure DevOps Starter を使った ASP.NETアプリ、Java のコンテナアプリの CI/CDのセットアップ
 
 https://www.youtube.com/watch?v=MOY_swYqCMA&t=1070s
 (17分50秒〜25分30秒)
