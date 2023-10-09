@@ -40,12 +40,28 @@ Dapr 経由で通信する pythonコンテナーアプリ、node.jsコンテナ�
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=1117s
 (18分37秒〜24分11秒)
 
+Azure Container Apps　とは
+
+https://www.youtube.com/watch?v=Z2h7AE9--mk
+
+
+
+Azure Container Apps デモ
+
+https://www.youtube.com/watch?v=Z2h7AE9--mk&t=900s
+
 Azure Spring Cloud
 
 Springフレームワーク、Azure Spring Cloudのデモ
 
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=1451s
 (24分11秒〜29分20秒)
+
+
+Azure Spring App
+
+https://www.youtube.com/watch?v=Lj249yT9LpE&t=60s
+
 
 DevOpsの概要
 
@@ -118,7 +134,13 @@ https://www.youtube.com/watch?v=LC-Q4yf-V7g&t=1488s
 
 
 
+Azure Functions 概要
 
+https://www.youtube.com/watch?v=-KWO94i9tqo&t=72s
+
+Azure Funcsions での　Java アプリの実行
+
+https://www.youtube.com/watch?v=-KWO94i9tqo&t=662s
 
 
 App Service へのコンテナーのデプロイのデモ
@@ -130,6 +152,17 @@ https://youtu.be/OogiYJ4ogtY&t=210s
 Gitでのコードの管理、コンテナーレジストリでのコンテナーイメージ管理、デプロイメントスロットを使ったABテスト、ダウンタイムなしでの更新など、アプリケーションの正常性監視、リモートデバッグ
 
 Docker イメージのビルド、コンテナーレジストリーへの Docker イメージのプッシュ、
+
+
+Azure App Service の概要
+
+https://www.youtube.com/watch?v=8so18Qp-IMo&t=502s
+
+
+App Service 上のJava アプリ
+
+https://www.youtube.com/watch?v=8so18Qp-IMo&t=1652s
+
 
 
 Azure Functionsの概要
