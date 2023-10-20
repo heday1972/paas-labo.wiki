@@ -221,7 +221,9 @@ https://www.youtube.com/watch?v=qa9-efToy1w&t=138s
 
 https://youtu.be/nb_VxXtJQ9M?si=RCEdyjL746QJD08C
 
+# Data Explorer/ Synapse Analytics etc データ分析基盤
 
+https://youtu.be/epo3Z_gU3wo?si=QJKZoVQLriQbUg5z
 
 
 https://youtu.be/yNowq1VNPFs
