@@ -215,6 +215,9 @@ https://youtu.be/OogiYJ4ogtY?si=vdNvpZGGhgcLvvyP
 https://www.youtube.com/watch?v=qa9-efToy1w&t=138s
 (2分18秒〜)
 
+# API Management
+
+https://youtu.be/nb_VxXtJQ9M?si=RCEdyjL746QJD08C
 
 
 
