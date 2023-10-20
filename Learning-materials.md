@@ -3,6 +3,8 @@
 https://www.youtube.com/watch?v=yNowq1VNPFs&t=415s
 (6分55秒〜8分14秒)
 
+# Azure コンテナー　アプリ開発
+
 https://www.youtube.com/live/MvPbHOA6Rtg?si=oQZfdwxbU_WM8rWe
 
 https://www.amazon.co.jp/Azure%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E9%96%8B%E7%99%BA-%E9%96%8B%E7%99%BA%E3%81%AB%E6%B3%A8%E5%8A%9B%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E5%AE%9F%E8%B7%B5%E6%89%8B%E6%B3%95-WEB-PRESS-plus/dp/4297132699/ref=mp_s_a_1_3?crid=3ITIZLDHDO9V7&keywords=azure+%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E9%96%8B%E7%99%BA&qid=1697759547&sprefix=azure+%E3%81%93%E3%82%93%E3%81%A6%2Caps%2C199&sr=8-3
