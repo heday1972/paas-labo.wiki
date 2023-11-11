@@ -1,1 +1,5 @@
-Welcome to the paas-labo wiki!
+このサイトでは、PaaSサービス開発に役立つ内容を提供しています。
+
+WEB+DB PRESS の記事の中から、特にPaaSサービス開発に役立つ記事をいくつか紹介しています。
+WEB+DB PRESS総集編 を購入すれば、技術評論社のサイトから当該記事の掲載された雑誌をダウンロードして、タブレットやPCなどで読むことができます
+[WEB+DB PRESS総集編［Vol.1～120］](https://gihyo.jp/book/2021/978-4-297-12215-7)
